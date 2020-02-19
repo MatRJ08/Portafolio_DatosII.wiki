@@ -46,3 +46,17 @@ Sección de la memoria que se comporta como LIFO
   * realloc
     * al pedir mas memoria lo mas probable que se tenga que relocalizar esta misma
   * free
+* Si no se hace un free de una variable (memory leak), ese espacio no se libera hasta cerrar el programa (Progra 2017)
+* Al pedir mas o nueva memoria en una memoria fragmentada, se necesita compactar la memoria
+  * Es un proceso caro
+
+### Cuando usar cada uno
+* Heap: bloques grandes de memoria
+  * Structs
+  * Arreglos muy largos
+  * Estructuras de memoria dinámica
+    * Listas
+    * Grafos
+* Stack: 
+  * variables de tamaño conocido, que no crecen dinámicamente
+  * variables de scope pequeño
