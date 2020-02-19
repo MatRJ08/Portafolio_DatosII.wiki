@@ -63,3 +63,4 @@ Sección de la memoria que se comporta como LIFO
 
 ### Punteros
 * Variables que almacenan direcciones de memoria donde se encuentra un dato
+* Su peso en memoria es equivalente a un int, independientemente del lenguaje
