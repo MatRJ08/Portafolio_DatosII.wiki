@@ -60,3 +60,6 @@ Sección de la memoria que se comporta como LIFO
 * Stack: 
   * variables de tamaño conocido, que no crecen dinámicamente
   * variables de scope pequeño
+
+### Punteros
+* Variables que almacenan direcciones de memoria donde se encuentra un dato
