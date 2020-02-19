@@ -39,7 +39,7 @@ Sección de la memoria que se comporta como LIFO
 * Con el Stack se **interactúa indirectamente**, mediante los llamados a funciones
 
 ### Heap:
-* El programador interactúa directamente con el heap, es decir, reserva, libera y aumenta o disminuye espacios reservados de memoria
+* El programador **interactúa directamente** con el heap, es decir, reserva, libera y aumenta o disminuye espacios reservados de memoria
 * Operaciones para interactuar con el heap
   * malloc
   * calloc
@@ -63,4 +63,9 @@ Sección de la memoria que se comporta como LIFO
 
 ### Punteros
 * Variables que almacenan direcciones de memoria donde se encuentra un dato
-* Su peso en memoria es equivalente a un int, independientemente del lenguaje
+* **Su peso en memoria es equivalente a un int**, independientemente del lenguaje
+* Se le declara el tipo para
+  * Chequeo de errores
+  * Saber cuantos bytes debe de ir a leer
+* Para asignar un valor se usa el andperson **&**
+* Para obtener el valor se usa el asterisco *
