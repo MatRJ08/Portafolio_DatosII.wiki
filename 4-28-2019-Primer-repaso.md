@@ -1,5 +1,8 @@
 # Bitacora
 ### Gestión de la memoria
+### Stack
+### Heap
+### Punteros
 
 # Apuntes
 
@@ -27,6 +30,80 @@ Memoria Virtual
 - Multi
   * Cargar solo algunas paginas de cada programa
 
+### Stack
+
+Lifo
+
+StackFrames(Llamadas a funcion)
+
+Se autogestiona (GoodFriend)
+
+Estructura(Espacio para)
+* Vriables internas
+* Linea que se retorna
+* Parametros
+
+### Heap
+
+No se autosugestiona
+
+Cada lenguaje provee un API para manejarlo
+
+### Cuando HEAP o STACK
+
+Heap
+* Largos Bloques de Memoria
+* Variables que viven mucho
+* Estructuras dinamicas
+
+Stack
+* Varianbles de Scope Local
+*
+
+### Ventajas y desventajas
+
+Heap+
+* Lifetime
+* Tamaño (Se le especifica el tamaño necesario)
+
+Stack+
+* Memoria temporal independiente
+* Evita errores
+
+Heap-
+* Mas trabajo
+* Mas bugs
+* Memoria eventualmente se fragmenta
+
+Stack-
+* Tiempo de vida corto
+* Comunicación restringida (El resultado de las variables se borran)
+
+# Punteros
+
+Normalmente se usan para el heap
+
+Dereferenciar un puntero = sacar el valor de memoria
+
+Normalmente quedan en un Bad Value (bloque random)
+
+Siempre inicializar puntero
+
+Se le puede dar Null, si se derefencia se de un error de runtime
+
+### Arreglos
+
+La variable apunta a la primera posición
+
+Para acceder a las demas se usan operaciones aritmeticas
+
+## Java
+
+Mas lenta la gestion por el garbage collector
+
+Menos bugs
+
+Primero marca y luego libera
 
 
 
