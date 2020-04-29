@@ -105,5 +105,7 @@ Menos bugs
 
 Primero marca y luego libera
 
+https://web.microsoftstream.com/video/f9106af6-6f32-47bd-851c-0f885ef1a7ae
+
 
 
