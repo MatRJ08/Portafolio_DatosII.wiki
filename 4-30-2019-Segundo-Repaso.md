@@ -16,6 +16,8 @@ En la clase padre se pueden definir métodos privados que no pueden acceder los 
 
 Polymorfismo: ejemplo de diferentes animales que pueden hacer lo mismo
 
+Dynamic Binding: Solo una copia del código, las muchas o diferentes instancias de un programa, usan los mismos métodos
+
 Reutilizar objetos:
 
 * herencia
